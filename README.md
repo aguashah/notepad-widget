@@ -1,5 +1,7 @@
 # ✎ NOTE//PAD — checklist notes with deadlines
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=notepad)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 Quick notes that clean up after themselves. Type a note, tick it off when it's done, and anything you forget expires into a bin you can restore from.
