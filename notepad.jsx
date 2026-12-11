@@ -1,5 +1,5 @@
 // NOTE//PAD — notepad checklist widget for Übersicht
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/notepad-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/notepad-widget).
 // Backend: ~/Library/Application Support/STUDYTERM/standalone/bin/notepad.py · data: …/standalone/data/notepad.json
 //
 //   Bottom field: click, type, ⏎ → the note lands on the board as a checklist row. Esc leaves the field.
